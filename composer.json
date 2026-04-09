@@ -1,0 +1,24 @@
+{
+    "name": "gpacalcteam/cgpa-calculator",
+    "description": "A lightweight PHP library for calculating GPA, CGPA, and SGPA. Supports 4.0 and 5.0 grading scales.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://gpacalc.app",
+    "authors": [
+        {
+            "name": "GPA Calculator Team",
+            "email": "contact@gpacalc.app",
+            "homepage": "https://gpacalc.app"
+        }
+    ],
+    "keywords": ["gpa", "cgpa", "sgpa", "calculator", "education", "academic", "grade-point-average"],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "GpaCalc\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
